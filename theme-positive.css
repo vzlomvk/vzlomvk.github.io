@@ -272,3 +272,17 @@ dialog .dialog-note{color:#5b748a;font-size:14px}
 h1 .hero-format{display:block;margin-top:12px;max-width:570px;font-size:clamp(24px,2.4vw,36px);line-height:1.24;letter-spacing:-.7px;font-weight:500;color:#087e91}
 @media(max-width:650px){h1 .hero-format{margin-top:10px;font-size:26px;line-height:1.26;letter-spacing:-.4px}}
 @media(max-width:370px){h1 .hero-format{font-size:24px}}
+
+
+/* SEO content blocks, light theme */
+.content-section .section-intro p{color:#5c7288}
+.seo-card{border-color:#d8e5ee;background:#fff;border-radius:16px}
+.seo-card h3{color:#22405e;font-weight:600}
+.seo-card p,.seo-card li{color:#5c7288}
+.seo-card a{color:#08788b}
+.seo-note{border-color:#d8e5ee;border-left-color:#08788b;background:#fff;border-radius:12px;color:#5c7288}
+
+/* Readable article copy and responsive navigation for the added sections. */
+.seo-card p,.seo-card li,.seo-note{font-size:16px}
+@media(max-width:950px){.header{height:auto;min-height:84px;flex-wrap:wrap;row-gap:12px;padding-top:20px;padding-bottom:16px}.header-status{margin-left:auto}.navigation{order:3;flex:1 0 100%;min-width:0;flex-wrap:wrap;gap:12px 24px}.navigation a,.navigation .nav-button{display:inline-flex;align-items:center;min-height:36px;padding:5px 0;white-space:nowrap}}
+@media(max-width:650px){.header{padding-top:18px;padding-bottom:12px}.navigation{gap:10px 22px}.navigation .nav-button{display:none}.nav-active::before{top:14px}}
