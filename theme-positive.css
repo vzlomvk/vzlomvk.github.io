@@ -267,3 +267,8 @@ dialog .dialog-note{color:#5b748a;font-size:14px}
 .terminal-log{flex:1 1 0px;height:0;min-height:0;max-height:none}
 @media(min-width:651px) and (max-width:950px){.workspace-grid{grid-template-rows:minmax(0,540px)}}
 @media(max-width:650px){.workspace-grid{grid-template-rows:auto}.terminal-panel{height:400px}.terminal-log{flex:1 1 0px;height:0;min-height:0;max-height:none}}
+
+/* Subject and animation format remain visible in the same heading. */
+h1 .hero-format{display:block;margin-top:12px;max-width:570px;font-size:clamp(24px,2.4vw,36px);line-height:1.24;letter-spacing:-.7px;font-weight:500;color:#087e91}
+@media(max-width:650px){h1 .hero-format{margin-top:10px;font-size:26px;line-height:1.26;letter-spacing:-.4px}}
+@media(max-width:370px){h1 .hero-format{font-size:24px}}
