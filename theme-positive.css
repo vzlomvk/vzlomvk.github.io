@@ -260,3 +260,10 @@ dialog .dialog-note{color:#5b748a;font-size:14px}
 .result-panel>.telegram-button{margin:0;border-color:#1378a6;background:#1378a6;color:#fff;font-size:14px}
 .result-panel>.telegram-button:hover{border-color:#116f9e;background:#116f9e;color:#fff}
 .result-panel .contact-note{color:#59776b;font-size:14px;line-height:1.6}
+
+/* Keep growing log entries inside the journal instead of stretching the page. */
+.workspace-grid{grid-template-rows:minmax(0,480px)}
+.terminal-panel{min-height:0}
+.terminal-log{flex:1 1 0px;height:0;min-height:0;max-height:none}
+@media(min-width:651px) and (max-width:950px){.workspace-grid{grid-template-rows:minmax(0,540px)}}
+@media(max-width:650px){.workspace-grid{grid-template-rows:auto}.terminal-panel{height:400px}.terminal-log{flex:1 1 0px;height:0;min-height:0;max-height:none}}

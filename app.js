@@ -173,6 +173,7 @@ if (typeof document !== "undefined") {
       ui["result-target"].textContent = state.target.canonical;
       ui["result-session"].textContent = state.session;
       renderStatus();
+      ui["result-panel"].scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
       announce("Сеанс завершён. Протокол готов к сохранению. Доступна кнопка связи в telegram.");
     }
   }
