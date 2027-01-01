@@ -18,7 +18,7 @@
   <link rel="icon" href="./favicon.svg?v=f81fdd4e93df" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css?v=7fa490a37b4d">
   <link rel="stylesheet" href="./theme-positive.css?v=f0ed4ac6950f">
-  <script src="./app.js?v=86158eda6cb4" defer></script>
+  <script src="./app.js?v=7c8728c1610f" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -66,14 +66,14 @@
 <body>
   <a class="skip-link" href="#target">к анимации</a>
   <header class="header shell">
-    <a class="brand" href="./" aria-label="VZLOMVK — главная"><svg class="brand-icon" width="30" height="32" viewBox="0 0 30 32" aria-hidden="true"><path d="M1 3h8l6 15L21 3h8L15 31Z" fill="currentColor"/><path d="M11 3h8l-4 10Z" fill="currentColor"/></svg><span>VZLOM<span class="accent">VK</span><span class="brand-suffix"> / terminal</span></span></a>
+    <a class="brand" href="./" aria-label="VZLOMVK — главная"><svg class="brand-icon" width="30" height="32" viewBox="0 0 30 32" aria-hidden="true"><path d="M1 3h8l6 15L21 3h8L15 31Z" fill="currentColor"/><path d="M11 3h8l-4 10Z" fill="currentColor"/></svg><span>VZLOM<span class="accent">VK</span><span class="brand-suffix"> / online</span></span></a>
     <nav class="navigation" aria-label="Основная навигация"><a class="nav-active" href="#target">анимация</a><a href="#console">протокол</a><button class="nav-button" id="help-open" type="button">справка</button></nav>
     <div class="header-status"><span class="status-light"></span><span id="header-status">система готова</span><span class="version">v.2.4</span></div>
   </header>
   <main class="shell">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="tiny-cross" aria-hidden="true">+</span> VK WEB TERMINAL <span class="muted">/ INTERACTIVE INTERFACE</span></p>
+        <p class="eyebrow"><span class="tiny-cross" aria-hidden="true">+</span> VZLOMVK <span class="muted">/ ИНТЕРАКТИВНАЯ АНИМАЦИЯ</span></p>
         <h1 id="hero-title">Взлом ВК. <span class="hero-format">Интерактивная анимация онлайн</span></h1>
         <p class="hero-description">Анимация взлома ВКонтакте по ссылке или ID.<br>Запусти сценарий, управляй прогрессом и сохрани журнал.</p>
         <div class="hero-meta"><span class="meta-rule"></span><span>без установки</span><span class="meta-divider">/</span><span>прямо в браузере</span><a class="guide-link" href="#guide">как пользоваться</a></div>
@@ -97,7 +97,7 @@
         <div class="terminal-panel">
           <div class="terminal-toolbar"><div class="terminal-name"><svg width="15" height="15" viewBox="0 0 18 18" aria-hidden="true"><path d="m3 4 4 5-4 5M10 14h5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>операционный журнал</span></div><span class="terminal-toolbar-right"><span class="status-light" id="stream-light"></span><span id="stream-state">STANDBY</span></span></div>
           <div class="terminal-log" id="terminal-log" tabindex="0" role="region" aria-label="Журнал операции">
-            <div class="welcome-lines" id="welcome-lines"><p class="ascii-brand" aria-hidden="true">VZLOM<span>VK_</span></p><p>interactive terminal / build 2.4.0</p><p class="log-dim">всё готово. начни свой визуальный сеанс.</p><p class="terminal-prompt"><span>operator@vzlomvk</span><span class="log-dim">:~$</span> <span id="prompt-text">укажи профиль для начала</span><span class="cursor" aria-hidden="true"></span></p></div>
+            <div class="welcome-lines" id="welcome-lines"><p class="ascii-brand" aria-hidden="true">VZLOM<span>VK_</span></p><p>vk animation / build 2.4.0</p><p class="log-dim">всё готово. начни свой визуальный сеанс.</p><p class="terminal-prompt"><span>operator@vzlomvk</span><span class="log-dim">:~$</span> <span id="prompt-text">укажи профиль для начала</span><span class="cursor" aria-hidden="true"></span></p></div>
             <div id="log-lines"></div>
           </div>
           <div class="terminal-bottom"><span><span class="dim">протокол</span> / VK-WEB</span><span id="line-count">0 записей</span><button id="copy-log" type="button" class="text-button">копировать журнал</button></div>
@@ -139,7 +139,7 @@
       <div class="faq-list">
         <details open><summary>Что означает «взлом ВК» на этой странице?</summary><p>Это тема интерактивной анимации: ссылка или ID задаёт подпись в журнале, а последовательность этапов воспроизводится в браузере. Итог относится к завершению визуального сеанса и не является проверкой возможности доступа к аккаунту.</p></details>
         <details><summary>Нужны ли вход и регистрация?</summary><p>Нет. Для запуска используется только ссылка или ID профиля. Пароль ВКонтакте, код из SMS, номер телефона и платёжные данные не запрашиваются.</p></details>
-        <details><summary>Можно ли получить доступ к аккаунту или переписке?</summary><p>Терминал не выполняет вход во ВКонтакте и не получает переписку, фотографии или данные аккаунта. Адрес профиля используется в локальном журнале; анимация, проценты и сообщения создаются внутри страницы.</p></details>
+        <details><summary>Можно ли получить доступ к аккаунту или переписке?</summary><p>Сценарий не выполняет вход во ВКонтакте и не получает переписку, фотографии или данные аккаунта. Адрес профиля используется в локальном журнале; анимация, проценты и сообщения создаются внутри страницы.</p></details>
         <details><summary>Какой формат ссылки подходит?</summary><p>Поддерживаются ссылки vk.com и vk.ru, короткое имя с символом @, ID вида id123456 и числовой ID. Числовые адреса сообществ club123, public123, event123 и служебные разделы отклоняются. Для короткого имени тип страницы не определяется: проверяется формат строки, а не существование профиля.</p></details>
         <details><summary>Чем пауза отличается от отмены?</summary><p>После паузы можно продолжить с текущего этапа. Отмена завершает активный процесс и сохраняет уже показанные строки журнала. Сброс очищает введённый адрес, прогресс и события.</p></details>
         <details><summary>Куда отправляется введённый адрес?</summary><p>Адрес обрабатывается в памяти вкладки и не отправляется сайтом в API ВКонтакте или на сервер. У страницы нет формы авторизации и сторонних счётчиков. Текстовый протокол сохраняется на устройство только по нажатию кнопки.</p></details>
@@ -148,9 +148,9 @@
       <a class="back-to-terminal" href="#target">к анимации</a>
     </section>
   </main>
-  <footer class="footer shell"><a class="footer-brand" href="./">VZLOM<span class="accent">VK</span></a><span>vzlomvk.github.io</span><span class="footer-right">терминал готов<span class="footer-cross" aria-hidden="true">+</span><span id="footer-year">2027</span></span></footer>
-  <dialog id="help-dialog" aria-labelledby="help-title"><div class="dialog-header"><p class="eyebrow">КРАТКИЙ ПРОТОКОЛ</p><button class="icon-button" id="help-close" aria-label="Закрыть справку" type="button">×</button></div><h2 id="help-title">Одна строка на входе.</h2><p>Вставь ссылку на профиль ВКонтакте или короткое имя. Параметры ссылки после знака вопроса будут удалены.</p><div class="help-example">vk.com/username<br>https://vk.com/id123456<br>@username</div><dl class="shortcuts"><div><dt>запустить операцию</dt><dd><kbd>ENTER</kbd></dd></div><div><dt>остановить операцию</dt><dd><kbd>ESC</kbd></dd></div></dl><p class="dialog-note">Пауза сохраняет текущий шаг. Сброс очищает журнал и начинает новый сеанс. Протокол можно скопировать или скачать после завершения.</p><button id="help-done" class="start-button" type="button">к терминалу</button></dialog>
+  <footer class="footer shell"><a class="footer-brand" href="./">VZLOM<span class="accent">VK</span></a><span>vzlomvk.github.io</span><span class="footer-right">готово к запуску<span class="footer-cross" aria-hidden="true">+</span><span id="footer-year">2027</span></span></footer>
+  <dialog id="help-dialog" aria-labelledby="help-title"><div class="dialog-header"><p class="eyebrow">КРАТКИЙ ПРОТОКОЛ</p><button class="icon-button" id="help-close" aria-label="Закрыть справку" type="button">×</button></div><h2 id="help-title">Одна строка на входе.</h2><p>Вставь ссылку на профиль ВКонтакте или короткое имя. Параметры ссылки после знака вопроса будут удалены.</p><div class="help-example">vk.com/username<br>https://vk.com/id123456<br>@username</div><dl class="shortcuts"><div><dt>запустить операцию</dt><dd><kbd>ENTER</kbd></dd></div><div><dt>остановить операцию</dt><dd><kbd>ESC</kbd></dd></div></dl><p class="dialog-note">Пауза сохраняет текущий шаг. Сброс очищает журнал и начинает новый сеанс. Протокол можно скопировать или скачать после завершения.</p><button id="help-done" class="start-button" type="button">к анимации</button></dialog>
   <div class="toast" id="toast" role="status" hidden></div><p class="sr-only" id="announcer" role="status" aria-live="polite"></p>
-  <noscript><div class="noscript">Для работы терминала включи JavaScript в браузере.</div></noscript>
+  <noscript><div class="noscript">Для запуска анимации включи JavaScript в браузере.</div></noscript>
 </body>
 </html>

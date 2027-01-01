@@ -285,7 +285,7 @@ if (typeof document !== "undefined") {
   ui["profile-input"].addEventListener("input", () => { ui["input-error"].hidden = true; ui["profile-input"].removeAttribute("aria-invalid"); });
   ui["pause-button"].addEventListener("click", pauseOrResume);
   ui["cancel-button"].addEventListener("click", cancel);
-  ui["clear-button"].addEventListener("click", () => { reset(); ui["profile-input"].focus({ preventScroll: true }); announce("Терминал сброшен."); });
+  ui["clear-button"].addEventListener("click", () => { reset(); ui["profile-input"].focus({ preventScroll: true }); announce("Сценарий сброшен."); });
   ui["copy-log"].addEventListener("click", copyLog);
   ui["download-report"].addEventListener("click", downloadReport);
   ui["new-run"].addEventListener("click", () => { reset(); ui["profile-input"].focus(); ui["target-form"].scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" }); });
